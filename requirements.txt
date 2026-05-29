@@ -1,0 +1,6 @@
+aiogram>=3.4,<4
+aiohttp>=3.9
+SQLAlchemy>=2.0
+aiosqlite>=0.19
+asyncpg>=0.29
+python-dotenv>=1.0
